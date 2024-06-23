@@ -13,8 +13,8 @@ Here I will document all the things I've learnt oevr the course of one year docu
  - Flags (rigid, Stop, hardStop,...)
  - How to perform rotation, translation and scaling (with metaparticles and effect flag)
  - How to make camera facing and camera attaching effects (Zpole, camera, source, -cameraAttahed and -cameraFacing)
- - How to time your effects and create a time stamp sheet (for making music video effects or attack animations)
- - Some basic generation techniques (circling particles, explosion, multiple particle rhythmic motions, distributing random effects without periodic resets)
+ - How to time your effects and create a time stamp sheet (using sequence and particlesequence) (for making music video effects or attack animations)
+ - Some basic generation techniques (circling particles, fire, explosion, multiple particle rhythmic motions, distributing random effects without periodic resets)
  - Getting started with screen filters (the basics)
    - Syntax notes (creating texture buffers and how to use them)
    - How to make a bloom filter
@@ -25,4 +25,6 @@ Here I will document all the things I've learnt oevr the course of one year docu
    - How to crop out an area of the screen (using screen masks and buffered particles) 
    - How to create distortion effect (using buffered particles)
    - How to create screen scrolling effect (filmreel effect) using the DOF blur material
+ - How to create subtitles (using tiled textures)
+ - Music and audio
  - Debugging and using support tools
