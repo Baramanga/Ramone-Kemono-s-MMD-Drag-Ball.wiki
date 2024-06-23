@@ -10,14 +10,19 @@ Here I will document all the things I've learnt oevr the course of one year docu
 
 ## SMFX
  - Syntax notes (define, create, arrayCreate, setf, seti and mathematical expressions)
+ - Flags (rigid, Stop, hardStop,...)
  - How to perform rotation, translation and scaling (with metaparticles and effect flag)
  - How to make camera facing and camera attaching effects (Zpole, camera, source, -cameraAttahed and -cameraFacing)
  - How to time your effects and create a time stamp sheet (for making music video effects or attack animations)
- - Some basic generation techniques (circling particles, explosion, multiple particle rhythmic motions)
+ - Some basic generation techniques (circling particles, explosion, multiple particle rhythmic motions, distributing random effects without periodic resets)
  - Getting started with screen filters (the basics)
+   - Syntax notes (creating texture buffers and how to use them)
    - How to make a bloom filter
    - How to make a colored filter
+   - How to make cartoon/manga filter
    - How to make a proximity sensitive filter
    - How to extract color channels
-   - How to create distortion effect (and making use of buffered particles)
+   - How to crop out an area of the screen (using screen masks and buffered particles) 
+   - How to create distortion effect (using buffered particles)
    - How to create screen scrolling effect (filmreel effect) using the DOF blur material
+ - Debugging and using support tools
