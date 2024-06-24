@@ -17,6 +17,7 @@ Here I will document all the things I've learnt oevr the course of one year docu
  - Ribbons and why they aren't often used for anything other than additive texture or solid color
  - How to make camera facing and camera attaching effects (Zpole, camera, source, -cameraAttahed and -cameraFacing)
  - How to make volumetric light/fog/shadow (layers, beam, and cone)
+ - How to make trailing footsteps (burning, echo, stained footsteps)
  - How to time your effects and create a time stamp sheet (using sequence and particlesequence) (for making music video effects or attack animations)
  - Some basic generation techniques (circling particles, fire, explosion, multiple particle rhythmic motions, distributing random effects without periodic resets)
  - Getting started with screen filters (the basics)
