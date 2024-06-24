@@ -12,6 +12,7 @@ Here I will document all the things I've learnt oevr the course of one year docu
  - Syntax notes (define, create, arrayCreate, setf, seti and mathematical expressions)
  - Flags (rigid, Stop, hardStop,...)
  - Particle render type (additive, alphaTestDissolve, depthNormalMap,...) 
+ - How to make tiled texture works (and when to use them)
  - How to perform rotation, translation and scaling (with metaparticles and effect flag)
  - How to move partciles (physics, force, emit, attractor, and path)
  - Ribbons and why they aren't often used for anything other than additive texture or solid color
