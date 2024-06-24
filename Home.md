@@ -26,7 +26,7 @@ Here I will document all the things I've learnt oevr the course of one year docu
    - How to make a colored filter
    - How to make cartoon/manga filter
    - How to make a proximity sensitive filter
-   - How to extract color channels
+   - How to extract color channels (and create chromatic abberation)
    - How to crop out an area of the screen (using screen masks and buffered particles) 
    - How to create distortion effect (using buffered particles)
    - How to create screen scrolling effect (filmreel effect) using the DOF blur material
