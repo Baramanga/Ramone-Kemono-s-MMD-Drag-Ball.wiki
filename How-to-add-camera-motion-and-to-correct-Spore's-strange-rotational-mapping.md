@@ -58,7 +58,7 @@ This tutorial will who you to add camera motion to your exported animation. Here
  - Under the location constraint to "MMD_Camera", right-click the numerical field of "Influence", and select "Paste Driver".
  - Right-click it again and select "Edit Driver":
    - Change "Type" from "Average Value" to "Scripted Expression" 
-   - Add another driver variable using "Add Input Variable", select "Prop" to be "MMD_Camera", and "Path" to eb "location[0]", callign this "var". The previously copied variable should be named "lens" by default.
+   - Add another driver variable using "Add Input Variable", select "Prop" to be "MMD_Camera", and "Path" to be "location[0]", callign this "var". The previously copied variable should be named "lens" by default.
    - Add this formula to the "Expression" field: `abs(lens/(4.8*(abs(var)+0.0001)))`
    - Add +0.1 to +0.4 if you want the camera to move closer to the camera target: `0.1 + abs(lens/(4.8*(abs(var)+0.0001)))`
 
