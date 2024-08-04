@@ -41,9 +41,13 @@ This tutorial will who you to add camera motion to your exported animation. Here
 
 ## Add the "camera bone" 
  - Select your dancer model armature, go to "Edit Mode"
-![image](https://github.com/user-attachments/assets/912fbf0a-bbef-41a5-aa34-f295d12e8a7f)
+
+<img src="https://github.com/user-attachments/assets/912fbf0a-bbef-41a5-aa34-f295d12e8a7f" width=30% height=30%>
+
  - Press Shift+A to create a new bone
-![image](https://github.com/user-attachments/assets/e47958a6-8ea2-49c2-a186-26782121c8c6)
+
+<img src="https://github.com/user-attachments/assets/e47958a6-8ea2-49c2-a186-26782121c8c6" width=30% height=30%>
+
  - Rename it to something else, I usually name mine "Spore_cam"
 
 ## Add the camera bone location constraint
