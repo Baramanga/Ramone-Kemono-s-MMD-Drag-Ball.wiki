@@ -50,3 +50,4 @@ This tutorial will who you to add camera motion to your exported animation. Here
 
 ## Add the camera bone location constraint
 ## Add the camera bone rotation constraint
+### Camera Correction formula for Spore
