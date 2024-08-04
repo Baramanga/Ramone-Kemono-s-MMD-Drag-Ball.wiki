@@ -1,5 +1,3 @@
-# How to add camera motion and to correct Spore's strange rotational mapping
-
 This tutorial will who you to add camera motion to your exported animation. Here we focus on MMD camera motions because MMD animations are the most common freely available animation out there, and worked on by many animators, but the principles are relatively the same.
 
 ## Import the camera and rescale the model
