@@ -56,7 +56,7 @@ This tutorial will who you to add camera motion to your exported animation. Here
  - Go to the "Focal Length" field, right-click the numerical field and select "Copy as New Driver".
  - Select the model armature again and go back to "Pose Mode", select the camera bone again and go back to the location constrains.
  - Under the location constraint to "MMD_Camera", right-click the numerical field of "Influence", and select "Paste Driver".
- - Right-click it again and select "Edit Driver":
+ - Right-click it again and select "Edit Driver". A Driver editting menu will pop up:
    - Change "Type" from "Average Value" to "Scripted Expression" 
    - Add another driver variable using "Add Input Variable", select "Prop" to be "MMD_Camera", and "Path" to be "location[0]", callign this "var". The previously copied variable should be named "lens" by default.
    - Add this formula to the "Expression" field: `abs(lens/(4.8*(abs(var)+0.0001)))`
