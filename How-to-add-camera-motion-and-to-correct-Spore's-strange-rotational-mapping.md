@@ -27,12 +27,12 @@ This tutorial will who you to add camera motion to your exported animation. Here
 <img src="https://github.com/user-attachments/assets/78d1978a-083e-422b-ad48-fc976d6be5b6" width=30% height=30%>
 
  - Adjust the position of the camera target and tilt angle:
-   - Add location constraint, select the "Target" with "ModeloMMD_arm", leaving the "Bone" option empty, deselect X and Y "Axis", and set the value to about 0.275 (with adjustment depending on the specific motions):
+   - Add location constraint, select the "Target" with "ModeloMMD_arm", leaving the "Bone" option empty, deselect X and Y "Axis", and set the value to about 0.275 (with adjustment depending on the specific motions). This make your camera target, and consequently your camera as well, get closer to the ground and keep your creature in its fov. Without this step your camera might be too high up most the time. Higher influence values make it closer to the ground:
 
 <img src="https://github.com/user-attachments/assets/e8d987ba-2097-4993-a83b-0a0eb9ea732d" width=30% height=30%>
 <img src="https://github.com/user-attachments/assets/2a326819-2c6e-40b1-852f-08cc396876ff" width=30% height=30%>
 
-   - Add rotation constraint, select the "Target" with "ModeloMMD_arm", leaving the "Bone" option empty, deselect Y and Z "Axis", and set the value to about 0.1 (increase if the camera keep clipping through the floor in Spore):
+   - Add rotation constraint, select the "Target" with "ModeloMMD_arm", leaving the "Bone" option empty, deselect Y and Z "Axis", and set the value to about 0.1 (increase if the camera keep clipping through the floor in Spore). This makes your camera more "horizontal", preventing it from clipping into the ground. Higher influence value make more horizontal:
 
 <img src="https://github.com/user-attachments/assets/fa5d2916-2518-4dba-918a-a1e466c4f4b8" width=30% height=30%>
 <img src="https://github.com/user-attachments/assets/64e82387-c53d-4691-afad-4c88fd103cff" width=30% height=30%>
