@@ -49,5 +49,18 @@ This tutorial will who you to add camera motion to your exported animation. Here
  - Rename it to something else, I usually name mine "Spore_cam"
 
 ## Add the camera bone location constraint
+ - Select "Pose Mode", and select your camera bone.
+ - Select "Bone Constraint Properties".
+ - Create 2 location constraints, one for the Camera, and one for MMD_Camera.
+ - Return to "Object Mode", select "Camera" under "MMD_Camera", and then select "Onject Data Properties"(the green film camera icon).
+ - Go to the "Focal Length" field, right-click the numerical field and select "Copy as New Driver".
+ - Select the model armature again and go back to "Pose Mode", select the camera bone again and go back to the location constrains.
+ - Under the location constraint to "MMD_Camera", right-click the numerical field of "Influence", and select "Paste Driver".
+ - Right-click it again and select "Edit Driver":
+   - Change "Type" from "Average Value" to "Scripted Expression" 
+   - Add another driver variable using "Add Input Variable", select "Prop" to be "MMD_Camera", and "Path" to eb "location[0]", callign this "var". The previously copied variable should be named "lens" by default.
+   - Add this formula to the "Expression" field: `abs(lens/(4.8*(abs(var)+0.0001)))`
+   - Add +0.1 to +0.4 if you want the camera to move closer to the camera target: `0.1 + abs(lens/(4.8*(abs(var)+0.0001)))`
+
 ## Add the camera bone rotation constraint
 ### Camera Correction formula for Spore
