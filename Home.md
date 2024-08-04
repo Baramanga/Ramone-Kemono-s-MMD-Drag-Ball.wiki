@@ -4,7 +4,7 @@ Here I will document all the things I've learnt oevr the course of one year docu
 
 ## Blender Add-on
  - How to change rest pose of models and compensate errors
- - How to add camera motion and to correct Spore's strange rotational mapping
+ - [How to add camera motion and to correct Spore's strange rotational mapping](https://github.com/Baramanga/Ramone-Kemono-s-MMD-Drag-Ball/wiki/How-to-add-camera-motion-and-to-correct-Spore's-strange-rotational-mapping)
  - How to add effects
  - How to map animations to Spore part morphs (eyes, hands and mouths)
 
